@@ -1,9 +1,14 @@
 # TAMamba
-TAMamba
+
+[IEEE TGRS 202X] TAMamba
+https://github.com/sstary/SSRS/tree/main/TAMamba#ieee-tgrs-202x-tamamba
+This repo is the official implementation of *A Topology-Aware Mamba Network with Physical Boundary Guidance for Remote Sensing Image Semantic Segmentation*.
+
 # Reference Repository
 If you have any questions about our training and testing template, including model selection, dataset download and preprocessing, please check this open-source repository:
 https://github.com/sstary/SSRS
 Our experimental template is derived from this project.
+
 
 # Environment & Training Configuration Modification Guide
 ## 1. Modify `train_DK_Mamba_Net_S3F_Dual42_16.py`
