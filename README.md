@@ -1,7 +1,5 @@
 # TAMamba
 
-[IEEE TGRS 202X] TAMamba
-https://github.com/sstary/SSRS/tree/main/TAMamba#ieee-tgrs-202x-tamamba
 This repo is the official implementation of *A Topology-Aware Mamba Network with Physical Boundary Guidance for Remote Sensing Image Semantic Segmentation*.
 
 # Reference Repository
