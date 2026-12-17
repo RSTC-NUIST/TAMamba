@@ -1,3 +1,4 @@
+```markdown
 # TAMamba
 
 This repo is the official implementation of *A Topology-Aware Mamba Network with Physical Boundary Guidance for Remote Sensing Image Semantic Segmentation*.
@@ -28,7 +29,7 @@ if __name__ == '__main__':
         print(f"\n=== Entering Test mode (Dataset: {DATASET}) ===")
         weight_path = 'path/to/your/weight.pth'  # Modify this line
         print(f"Loading weights from: {weight_path}")
-
+```
 
 ## Environment & Training Configuration Modification Guide
 ### 1. Modify `train_DK_Mamba_Net_S3F_Dual42_16.py`
@@ -38,10 +39,10 @@ Add the following code snippet at the very top of the script **before all librar
 import os
 # Assign training task to GPU 0
 os.environ["CUDA_VISIBLE_DEVICES"] = "0"
+```
 
-
-### 1.2 Modify the Save Path of the Best Model Weights
-#### Original Code Segment
+#### 1.2 Modify the Save Path of the Best Model Weights
+##### Original Code Segment
 ```python
 if current_MIoU > MIoU_best:
     MIoU_best = current_MIoU
@@ -49,6 +50,7 @@ if current_MIoU > MIoU_best:
     os.makedirs(os.path.dirname(save_path), exist_ok=True)
     torch.save(net.state_dict(), save_path)
     print(f"***** New best model saved to {save_path} *****")
+```
 ```
 
 #### Modified Code (Linux System)
