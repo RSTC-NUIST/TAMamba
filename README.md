@@ -30,8 +30,8 @@ if __name__ == '__main__':
         print(f"Loading weights from: {weight_path}")
 
 
-# Environment & Training Configuration Modification Guide
-## 1. Modify `train_DK_Mamba_Net_S3F_Dual42_16.py`
+### Environment & Training Configuration Modification Guide
+### 1. Modify `train_DK_Mamba_Net_S3F_Dual42_16.py`
 ### 1.1 Specify Single GPU (GPU 0) for Training
 Add the following code snippet at the very top of the script **before all library imports** to bind the training task to GPU 0 only:
 ```python
